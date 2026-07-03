@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title style="color: plum;">selling price predicition ML model</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+    <div>
+        <h1 style="color:maroon ;">Selling Price Prediction MAchine Learning Model</h1>
+
+        <form method="POST", action="/predict/">
+            {% csrf_token %}
+            {{ form.as_p}}
+            <button type="submit">Predict Selling Price</button>
+        </form>
+    </div>
+    <style>
+        body{
+            text-align: center;
+            background-color: lavender;
+        
+            margin: 0;
+            height: 90vh;
+            display: flex;
+            justify-content: center;   
+            align-items: center;       
+}
+
+    </style>
+</body>
+</html>

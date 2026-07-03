@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title style="color: plum;">Predicted Selling Price</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div>
+        <h1 style="color: blueviolet;"> Prediction Result</h1>
+        <h1 style="color: blueviolet;">km_driven: {{km}} years</h1>
+        <h1>predicted Selling Price: ₹{{ selling_price }}</h1>
+        <img src="{{ plot_url }}" alt="Selling Price Prediction" width="600"><br><br>
+        <a href="/">Predict Again</a>  
+    </div>
+    <style>
+        body{
+            text-align: center;
+            background-color: silver;
+        }
+
+    </style>
+</body>
+</html>
